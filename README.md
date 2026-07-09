@@ -75,5 +75,75 @@ BMI = Weight (kg) / Height² (m²)
 - Mathematical calculations
 - Output formatting
 
+# 🔐 Password Generator (Python)
+
+A simple and secure Password Generator built with Python. This command-line application allows users to generate strong random passwords based on their preferences.
+
+## 📌 Features
+
+- Generate random passwords
+- Custom password length (minimum 8 characters)
+- Choose from:
+  - Uppercase letters (A-Z)
+  - Lowercase letters (a-z)
+  - Numbers (0-9)
+  - Special symbols (!, @, #, etc.)
+- Input validation for password length
+- Requires at least two character types for better security
+- Option to generate multiple passwords
+
+## 🛠️ Technologies Used
+
+- Python 3
+- `random` module
+- `string` module
+
+## 📂 Project Structure
+
+```
+Password-Generator/
+│── password_generator.py
+│── README.md
+```
+
+## ▶️ How to Run
+
+1. Make sure Python 3 is installed.
+2. Download or clone this repository.
+3. Open a terminal in the project folder.
+4. Run the program:
+
+```bash
+python password_generator.py
+```
+
+## 💻 Sample Output
+
+```
+Enter password length (minimum 8): 12
+Include uppercase letters? (y/n): y
+Include lowercase letters? (y/n): y
+Include numbers? (y/n): y
+Include symbols? (y/n): y
+
+Generated Password:
+A@8kP!2mQ#7x
+```
+
+## ✅ Validation
+
+- Password length must be at least 8 characters.
+- At least two character types must be selected.
+- Invalid inputs are handled using exception handling.
+
+## 📚 Concepts Used
+
+- Functions
+- Loops
+- Conditional Statements
+- Exception Handling
+- Strings
+- Randomization
+
 ## 👨‍💻 Author
 **Shaik Fazal**
