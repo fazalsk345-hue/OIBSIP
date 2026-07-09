@@ -145,5 +145,105 @@ A@8kP!2mQ#7x
 - Strings
 - Randomization
 
+# 🌤️ Weather Forecast Application (Python)
+
+A simple Weather Forecast Application built with Python that fetches real-time weather information using the OpenWeatherMap API. Users can search for any city and view current weather details in both Celsius and Fahrenheit.
+
+## 📌 Features
+
+- Search weather by city name
+- Displays real-time weather information
+- Shows temperature in Celsius and Fahrenheit
+- Displays humidity, weather condition, and wind speed
+- Handles invalid city names and API key errors
+- Network timeout and connection error handling
+- Allows multiple weather searches in one session
+
+## 🛠️ Technologies Used
+
+- Python 3
+- Requests Library
+- OpenWeatherMap API
+
+## 📂 Project Structure
+
+```
+Weather-Forecast-App/
+│── weather_forecast.py
+│── README.md
+```
+
+## ▶️ How to Run
+
+### 1. Install Python
+Make sure Python 3 is installed on your system.
+
+### 2. Install the Requests Library
+
+```bash
+pip install requests
+```
+
+### 3. Get an API Key
+
+Create a free account on **OpenWeatherMap** and generate an API key.
+
+Replace this line in the code:
+
+```python
+API_KEY = "YOUR_API_KEY"
+```
+
+with your own API key.
+
+### 4. Run the Program
+
+```bash
+python weather_forecast.py
+```
+
+## 💻 Sample Output
+
+```
+=============================================
+      🌤️ WEATHER FORECAST APPLICATION 🌤️
+=============================================
+
+Enter City Name or ZIP Code: Hyderabad
+
+=============================================
+          WEATHER REPORT
+=============================================
+📍 Location      : Hyderabad
+🌡 Temperature   : 31.20 °C
+🌡 Temperature   : 88.16 °F
+💧 Humidity      : 62 %
+☁ Condition     : Clear Sky
+🌬 Wind Speed    : 3.60 m/s
+=============================================
+```
+
+## ✅ Features Implemented
+
+- Input validation
+- Real-time weather data
+- Temperature conversion (°C to °F)
+- Exception handling
+- API integration
+- User-friendly command-line interface
+
+## 📚 Concepts Used
+
+- Python Functions
+- Loops
+- Conditional Statements
+- Exception Handling
+- API Integration
+- JSON Data Handling
+- Requests Module
+- User Input Validation
+
+## 🚀 Future Improvements
+
 ## 👨‍💻 Author
 **Shaik Fazal**
